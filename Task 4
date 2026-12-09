@@ -1,0 +1,13 @@
+CREATE TABLE Student (
+    id INT,
+    name VARCHAR(30),
+    age INT,
+    department VARCHAR(20),
+    marks INT
+); 
+INSERT INTO Student VALUES
+(1, 'Arun', 20, 'CSE', 85),
+(2, 'Bala', 21, 'IT', 90),
+(3, 'Charan', 19, 'CSE', 75),
+(4, 'David', 22, 'ECE', 80),
+(5, 'Ezhil', 20, 'IT', 95);
