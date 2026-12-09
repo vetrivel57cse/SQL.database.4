@@ -1,0 +1,6 @@
+SELECT * FROM Student;
+SELECT * FROM Student WHERE marks > 80;
+SELECT * FROM Student ORDER BY marks DESC;
+SELECT * FROM Student LIMIT 3;
+SELECT * FROM Student WHERE name LIKE 'A%';
+SELECT AVG(marks) FROM Student;
